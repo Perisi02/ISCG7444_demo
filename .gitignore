@@ -1,0 +1,6 @@
+.idea
+.venv
+.env
+# Optional for now I think
+__pycache__
+*.pyc
